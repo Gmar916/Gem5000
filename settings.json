@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "buns.mcsh.io",
+    "ip": "epictitans300.mcsh.io",
     "port": 25565,
     "version": "",
     "try-creative": false
@@ -32,7 +32,7 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
+        "Sup",
         "I like to play Minecraft!"
       ]
     },
